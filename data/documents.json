@@ -1,0 +1,77 @@
+[
+  {
+    "id": "d01",
+    "title": "Work from home policy",
+    "text": "Employees may request work from home with prior manager approval. The manager reviews role suitability, schedule and business needs. Remote employees must remain available during working hours."
+  },
+  {
+    "id": "d02",
+    "title": "Remote work attendance and security",
+    "text": "Work from home employees must mark attendance in the HR portal, attend scheduled meetings and follow company data security rules. Remote work days require manager approval."
+  },
+  {
+    "id": "d03",
+    "title": "Resignation and notice period",
+    "text": "Employees who resign must serve a 30 day notice period unless a different period is stated in their employment contract. HR coordinates the resignation process and handover."
+  },
+  {
+    "id": "d04",
+    "title": "Annual and casual leave entitlement",
+    "text": "Full-time employees receive annual paid leave and casual leave according to their employment category. Leave requests must be submitted through the HR portal and approved by the manager."
+  },
+  {
+    "id": "d05",
+    "title": "Sick and medical leave procedure",
+    "text": "Employees taking medical or sick leave should inform their manager as soon as possible and submit a leave request to HR. A medical certificate may be requested for extended absence."
+  },
+  {
+    "id": "d06",
+    "title": "Remote work equipment",
+    "text": "The IT team provides an approved laptop to eligible remote employees. Additional monitors and accessories require manager approval. Employees should contact IT support for technical issues."
+  },
+  {
+    "id": "d07",
+    "title": "Monthly payroll and salary date",
+    "text": "Monthly salary is normally credited to employee bank accounts on the last working day of each month. Payslips are available through the employee payroll portal."
+  },
+  {
+    "id": "d08",
+    "title": "Attendance and late arrival policy",
+    "text": "Employees are expected to start work at their scheduled time. If an employee will be late, they must notify their manager. Repeated late arrivals may be reviewed by HR."
+  },
+  {
+    "id": "d09",
+    "title": "Probation and confirmation",
+    "text": "New employees normally complete a six month probation period. Their manager reviews performance before confirmation. HR communicates confirmation or any approved extension."
+  },
+  {
+    "id": "d10",
+    "title": "Maternity leave policy",
+    "text": "Eligible employees may apply for maternity leave through HR. The employee should notify HR in advance and provide required supporting documents. HR confirms applicable duration and eligibility."
+  },
+  {
+    "id": "d11",
+    "title": "Expense reimbursement claims",
+    "text": "Employees must submit business expense claims with original receipts and manager approval within 30 days of the expense. Finance processes approved claims according to payroll schedules."
+  },
+  {
+    "id": "d12",
+    "title": "Information technology support",
+    "text": "Employees can contact the IT help desk for laptop, account, network and software support. Requests should include a description of the issue and employee contact details."
+  },
+  {
+    "id": "d13",
+    "title": "Overtime approval",
+    "text": "Overtime work must be approved by the manager before it is performed. Employees should record approved overtime in the time tracking system."
+  },
+  {
+    "id": "d14",
+    "title": "Public holidays",
+    "text": "The company publishes an annual holiday calendar. Employees should check the HR portal for official public holiday dates and office closures."
+  },
+  {
+    "id": "d15",
+    "title": "Employee benefits",
+    "text": "Human Resources provides information about insurance, wellness benefits and other employee programs. Eligibility depends on employment category."
+  }
+]
